@@ -1,3 +1,4 @@
-# 검수용: 모든 HTML에 noindex 유지. 공개용 설정은 승인 후 별도 적용.
 User-agent: *
 Allow: /
+
+Sitemap: https://suntree365.com/sitemap.xml
