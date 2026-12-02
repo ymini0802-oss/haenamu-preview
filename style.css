@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;600;700&display=swap');:root{--g:#183153;--cream:#F3F8FF;--ink:#183153;--muted:#47658A}
+:root{--g:#183153;--cream:#F3F8FF;--ink:#183153;--muted:#47658A}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;font-family:'Noto Sans KR',sans-serif;color:var(--ink);word-break:keep-all}
